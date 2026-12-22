@@ -1,5 +1,7 @@
 import 'package:flutter/material.dart';
 
+import 'features/game_space/presentation/game_space_screen.dart';
+
 void main() {
   runApp(const MainApp());
 }
@@ -9,12 +11,15 @@ class MainApp extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    return const MaterialApp(
-      home: Scaffold(
-        body: Center(
-          child: Text('Give a nigga brain.'),
-        ),
+    return MaterialApp(
+      title: 'Game Space Translator',
+      debugShowCheckedModeBanner: false,
+      theme: ThemeData(
+        useMaterial3: true,
+        colorSchemeSeed: const Color(0xFF00E5FF),
+        brightness: Brightness.dark,
       ),
+      home: const GameSpaceScreen(),
     );
   }
 }
